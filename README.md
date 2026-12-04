@@ -2,11 +2,7 @@
 
 Sistema de finanças pessoais desenvolvido em TypeScript, com API GraphQL, Prisma e SQLite em `backend/`, e React + Vite em `frontend/`.
 
-- [Instruções e checklist](CHECKLIST.md)
-- [Enunciado original](docs/INSTRUCOES_ORIGINAIS.md)
-- [Referência visual](https://www.figma.com/design/8etqaLQGNy3D0mNGWiZnuU/Financy--Community-)
-
-![Dashboard Financy](docs/screenshots/dashboard-desktop.png)
+[Referência visual no Figma](https://www.figma.com/design/8etqaLQGNy3D0mNGWiZnuU/Financy--Community-).
 
 ## Executar localmente
 
@@ -36,10 +32,6 @@ npm run test:e2e
 
 `check` verifica os tipos, executa os testes de integração da API e compila os dois projetos. Os testes de navegador usam Chromium, uma API real e um banco exclusivo de testes (`backend/prisma/e2e.db`), recriado a cada execução. Eles não alteram o banco de desenvolvimento. Em Linux sem dependências do navegador, use `npx playwright install --with-deps chromium`.
 
-- [Evidências e limites da validação](docs/VALIDACAO.md)
-- [Contrato da API e regras de dados](docs/API.md)
-- [Referências de layout e Style Guide](docs/FIGMA.md)
-
 O workflow do GitHub Actions executa os mesmos checks em pushes e pull requests. Capturas e traces de testes ficam disponíveis como artefatos do workflow.
 
 ## Estrutura
@@ -55,7 +47,7 @@ frontend/
   src/dialogs.tsx     formulários de transação e categoria
   src/styles.css      tokens e estilos responsivos
 tests/e2e/            fluxos reais de navegador e geometria do layout
-docs/                 instruções, contrato, checklist e evidências
+scripts/              configuração inicial e servidor dos testes de navegador
 ```
 
 ## Páginas e comportamento
@@ -99,6 +91,6 @@ Em outro terminal, `npm run preview -w frontend -- --port 5173` serve o build pa
 
 ## Escopo da entrega
 
-Todos os requisitos funcionais obrigatórios estão mapeados no checklist. Upload de avatar é opcional e não foi incluído. Recuperação por e-mail não tem requisito de back-end nem tela no Figma; o link do login informa que ela não está disponível, sem simular envio de mensagens.
+Upload de avatar é opcional e não foi incluído. Recuperação por e-mail não tem requisito de back-end nem tela no Figma; o link do login informa que ela não está disponível, sem simular envio de mensagens.
 
 O repositório é público. O envio de seu link na plataforma acadêmica deve ser feito pelo responsável pela entrega.
