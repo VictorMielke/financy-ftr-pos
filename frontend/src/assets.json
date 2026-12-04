@@ -1,0 +1,435 @@
+{
+  "transactions": {
+    "imgIconCircleArrowUp": {
+      "src": "/assets/figma/transactions/imgIconCircleArrowUp.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconCircleArrowDown": {
+      "src": "/assets/figma/transactions/imgIconCircleArrowDown.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgLogo": {
+      "src": "/assets/figma/transactions/imgLogo.svg",
+      "width": 100.0,
+      "height": 24.0
+    },
+    "imgIconPlus": {
+      "src": "/assets/figma/transactions/imgIconPlus.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconSearch": {
+      "src": "/assets/figma/transactions/imgIconSearch.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconChevronDown": {
+      "src": "/assets/figma/transactions/imgIconChevronDown.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconUtensils": {
+      "src": "/assets/figma/transactions/imgIconUtensils.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconTrash": {
+      "src": "/assets/figma/transactions/imgIconTrash.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconSquarePen": {
+      "src": "/assets/figma/transactions/imgIconSquarePen.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconCarFront": {
+      "src": "/assets/figma/transactions/imgIconCarFront.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconShoppingCart": {
+      "src": "/assets/figma/transactions/imgIconShoppingCart.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconPiggyBank": {
+      "src": "/assets/figma/transactions/imgIconPiggyBank.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconToolCase": {
+      "src": "/assets/figma/transactions/imgIconToolCase.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconBriefcaseBusiness": {
+      "src": "/assets/figma/transactions/imgIconBriefcaseBusiness.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconTicket": {
+      "src": "/assets/figma/transactions/imgIconTicket.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconChevronLeft": {
+      "src": "/assets/figma/transactions/imgIconChevronLeft.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconChevronRight": {
+      "src": "/assets/figma/transactions/imgIconChevronRight.svg",
+      "width": 16.0,
+      "height": 16.0
+    }
+  },
+  "categories": {
+    "imgLogo": {
+      "src": "/assets/figma/categories/imgLogo.svg",
+      "width": 100.0,
+      "height": 24.0
+    },
+    "imgIconPlus": {
+      "src": "/assets/figma/categories/imgIconPlus.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconTag": {
+      "src": "/assets/figma/categories/imgIconTag.svg",
+      "width": 24.0,
+      "height": 24.0
+    },
+    "imgIconArrowUpDown": {
+      "src": "/assets/figma/categories/imgIconArrowUpDown.svg",
+      "width": 24.0,
+      "height": 24.0
+    },
+    "imgIconUtensils": {
+      "src": "/assets/figma/categories/imgIconUtensils.svg",
+      "width": 24.0,
+      "height": 24.0
+    },
+    "imgIconUtensils1": {
+      "src": "/assets/figma/categories/imgIconUtensils1.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconTrash": {
+      "src": "/assets/figma/categories/imgIconTrash.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconSquarePen": {
+      "src": "/assets/figma/categories/imgIconSquarePen.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconCarFront": {
+      "src": "/assets/figma/categories/imgIconCarFront.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconToolCase": {
+      "src": "/assets/figma/categories/imgIconToolCase.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconTicket": {
+      "src": "/assets/figma/categories/imgIconTicket.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconPiggyBank": {
+      "src": "/assets/figma/categories/imgIconPiggyBank.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconShoppingCart": {
+      "src": "/assets/figma/categories/imgIconShoppingCart.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconBriefcaseBusiness": {
+      "src": "/assets/figma/categories/imgIconBriefcaseBusiness.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconTrash1": {
+      "src": "/assets/figma/categories/imgIconTrash1.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconHeartPulse": {
+      "src": "/assets/figma/categories/imgIconHeartPulse.svg",
+      "width": 16.0,
+      "height": 16.0
+    }
+  },
+  "profile": {
+    "imgLogo": {
+      "src": "/assets/figma/profile/imgLogo.svg",
+      "width": 100.0,
+      "height": 24.0
+    },
+    "imgIconUserRound": {
+      "src": "/assets/figma/profile/imgIconUserRound.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconMail": {
+      "src": "/assets/figma/profile/imgIconMail.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconLogOut": {
+      "src": "/assets/figma/profile/imgIconLogOut.svg",
+      "width": 18.0,
+      "height": 18.0
+    }
+  },
+  "category-dialog": {
+    "imgIconX": {
+      "src": "/assets/figma/category-dialog/imgIconX.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconBriefcaseBusiness": {
+      "src": "/assets/figma/category-dialog/imgIconBriefcaseBusiness.svg",
+      "width": 20.0,
+      "height": 20.0
+    },
+    "imgIconCarFront": {
+      "src": "/assets/figma/category-dialog/imgIconCarFront.svg",
+      "width": 20.0,
+      "height": 20.0
+    },
+    "imgIconHeartPulse": {
+      "src": "/assets/figma/category-dialog/imgIconHeartPulse.svg",
+      "width": 20.0,
+      "height": 20.0
+    },
+    "imgIconPiggyBank": {
+      "src": "/assets/figma/category-dialog/imgIconPiggyBank.svg",
+      "width": 20.0,
+      "height": 20.0
+    },
+    "imgIconShoppingCart": {
+      "src": "/assets/figma/category-dialog/imgIconShoppingCart.svg",
+      "width": 20.0,
+      "height": 20.0
+    },
+    "imgIconTicket": {
+      "src": "/assets/figma/category-dialog/imgIconTicket.svg",
+      "width": 20.0,
+      "height": 20.0
+    },
+    "imgIconToolCase": {
+      "src": "/assets/figma/category-dialog/imgIconToolCase.svg",
+      "width": 20.0,
+      "height": 20.0
+    },
+    "imgIconUtensils": {
+      "src": "/assets/figma/category-dialog/imgIconUtensils.svg",
+      "width": 20.0,
+      "height": 20.0
+    },
+    "imgIconPawPrint": {
+      "src": "/assets/figma/category-dialog/imgIconPawPrint.svg",
+      "width": 20.0,
+      "height": 20.0
+    },
+    "imgIconHouse": {
+      "src": "/assets/figma/category-dialog/imgIconHouse.svg",
+      "width": 20.0,
+      "height": 20.0
+    },
+    "imgIconGift": {
+      "src": "/assets/figma/category-dialog/imgIconGift.svg",
+      "width": 20.0,
+      "height": 20.0
+    },
+    "imgIconDumbbell": {
+      "src": "/assets/figma/category-dialog/imgIconDumbbell.svg",
+      "width": 20.0,
+      "height": 20.0
+    },
+    "imgIconBookOpen": {
+      "src": "/assets/figma/category-dialog/imgIconBookOpen.svg",
+      "width": 20.0,
+      "height": 20.0
+    },
+    "imgIconBaggageClaim": {
+      "src": "/assets/figma/category-dialog/imgIconBaggageClaim.svg",
+      "width": 20.0,
+      "height": 20.0
+    },
+    "imgIconMailbox": {
+      "src": "/assets/figma/category-dialog/imgIconMailbox.svg",
+      "width": 20.0,
+      "height": 20.0
+    },
+    "imgIconReceiptText": {
+      "src": "/assets/figma/category-dialog/imgIconReceiptText.svg",
+      "width": 20.0,
+      "height": 20.0
+    }
+  },
+  "register": {
+    "imgLogo": {
+      "src": "/assets/figma/register/imgLogo.svg",
+      "width": 134.0,
+      "height": 32.0
+    },
+    "imgIconUserRound": {
+      "src": "/assets/figma/register/imgIconUserRound.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconMail": {
+      "src": "/assets/figma/register/imgIconMail.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconLock": {
+      "src": "/assets/figma/register/imgIconLock.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconEyeClosed": {
+      "src": "/assets/figma/register/imgIconEyeClosed.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconLogIn": {
+      "src": "/assets/figma/register/imgIconLogIn.svg",
+      "width": 18.0,
+      "height": 18.0
+    }
+  },
+  "transaction-dialog": {
+    "imgIconX": {
+      "src": "/assets/figma/transaction-dialog/imgIconX.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconCircleArrowDown": {
+      "src": "/assets/figma/transaction-dialog/imgIconCircleArrowDown.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconCircleArrowUp": {
+      "src": "/assets/figma/transaction-dialog/imgIconCircleArrowUp.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgCurrency": {
+      "src": "/assets/figma/transaction-dialog/imgCurrency.svg",
+      "width": 16.0886,
+      "height": 16.0
+    },
+    "imgIconChevronDown": {
+      "src": "/assets/figma/transaction-dialog/imgIconChevronDown.svg",
+      "width": 16.0,
+      "height": 16.0
+    }
+  },
+  "type": {},
+  "colors": {},
+  "dashboard": {
+    "imgLogo": {
+      "src": "/assets/figma/dashboard/imgLogo.svg",
+      "width": 100.0,
+      "height": 24.0
+    },
+    "imgIconWallet": {
+      "src": "/assets/figma/dashboard/imgIconWallet.svg",
+      "width": 20.0,
+      "height": 20.0
+    },
+    "imgIconCircleArrowUp": {
+      "src": "/assets/figma/dashboard/imgIconCircleArrowUp.svg",
+      "width": 20.0,
+      "height": 20.0
+    },
+    "imgIconCircleArrowDown": {
+      "src": "/assets/figma/dashboard/imgIconCircleArrowDown.svg",
+      "width": 20.0,
+      "height": 20.0
+    },
+    "imgIconChevronRight": {
+      "src": "/assets/figma/dashboard/imgIconChevronRight.svg",
+      "width": 20.0,
+      "height": 20.0
+    },
+    "imgIconBriefcaseBusiness": {
+      "src": "/assets/figma/dashboard/imgIconBriefcaseBusiness.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconCircleArrowUp1": {
+      "src": "/assets/figma/dashboard/imgIconCircleArrowUp1.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconUtensils": {
+      "src": "/assets/figma/dashboard/imgIconUtensils.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconCircleArrowDown1": {
+      "src": "/assets/figma/dashboard/imgIconCircleArrowDown1.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconCarFront": {
+      "src": "/assets/figma/dashboard/imgIconCarFront.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconShoppingCart": {
+      "src": "/assets/figma/dashboard/imgIconShoppingCart.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconPiggyBank": {
+      "src": "/assets/figma/dashboard/imgIconPiggyBank.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconPlus": {
+      "src": "/assets/figma/dashboard/imgIconPlus.svg",
+      "width": 20.0,
+      "height": 20.0
+    }
+  },
+  "login": {
+    "imgLogo": {
+      "src": "/assets/figma/login/imgLogo.svg",
+      "width": 134.0,
+      "height": 32.0
+    },
+    "imgIconMail": {
+      "src": "/assets/figma/login/imgIconMail.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconLock": {
+      "src": "/assets/figma/login/imgIconLock.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconEyeClosed": {
+      "src": "/assets/figma/login/imgIconEyeClosed.svg",
+      "width": 16.0,
+      "height": 16.0
+    },
+    "imgIconUserRoundPlus": {
+      "src": "/assets/figma/login/imgIconUserRoundPlus.svg",
+      "width": 18.0,
+      "height": 18.0
+    }
+  }
+}
