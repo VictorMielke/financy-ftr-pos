@@ -62,14 +62,15 @@ Cada item só será marcado após implementação e validação. Os testes e sua
 - [x] Repositório público no GitHub com `backend/` e `frontend/`.
 - [x] Commits por etapa funcional enviados ao GitHub.
 - [x] Documentação final e checklist atualizados com evidências reais.
+
 ### Ação externa do responsável pela entrega
 
 - [ ] Enviar o link na plataforma acadêmica. Esta sessão não tem acesso à plataforma; o sistema e o repositório estão prontos para envio.
 
 ## Decisões de escopo
 
-A referência tem seis páginas, sem tela de recuperação de senha. O link visual de recuperação será acompanhado de explicação honesta, sem simular envio de e-mail. Upload de avatar é opcional e não faz parte desta entrega.
-A remoção de uma categoria preservará as transações, exibidas como “Sem categoria”.
+A referência tem seis páginas, sem tela de recuperação de senha. O link visual de recuperação apresenta uma explicação de indisponibilidade, sem simular envio de e-mail. Upload de avatar é opcional e não faz parte desta entrega.
+A remoção de uma categoria preserva as transações, exibidas como “Sem categoria”.
 
 ## Evidências
 

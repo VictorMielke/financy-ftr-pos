@@ -14,6 +14,9 @@ Validação local em 04/12/2026, com Node.js 24, npm, SQLite e Chromium. Os resu
 | `git diff --check` | Sem problemas de whitespace |
 | Assets | 83 SVGs locais não vazios; imagens visíveis com carregamento e dimensões conferidos |
 | GitHub | Repositório público com commits por etapa |
+| Instalação limpa | Clone independente, `npm ci`, `npm run setup` e `npm run check` aprovados |
+| Builds em execução | API compilada com `/health` e autenticação respondendo; cinco rotas HTTP do frontend compilado respondendo 200 |
+| Checks no GitHub Actions | Instalação, setup, tipos, 16 testes da API, builds e 3 cenários de navegador aprovados no [run 47365553748](https://github.com/VictorMielke/financy-ftr-pos/actions/runs/47365553748) |
 
 ## API com banco real
 
