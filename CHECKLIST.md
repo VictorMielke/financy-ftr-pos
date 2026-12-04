@@ -18,19 +18,19 @@ Cada item só será marcado após implementação e validação. Os testes e sua
 
 ## Back-end
 
-- [ ] Cadastro e login.
-- [ ] Isolamento de transações e categorias por usuário, inclusive nas relações e mutações.
-- [ ] Criar transação.
-- [ ] Deletar transação.
-- [ ] Editar transação.
-- [ ] Listar todas as transações.
-- [ ] Criar categoria.
-- [ ] Deletar categoria.
-- [ ] Editar categoria.
-- [ ] Listar todas as categorias.
-- [ ] TypeScript, GraphQL, Prisma e SQLite.
-- [ ] CORS habilitado.
-- [ ] `.env.example` com `JWT_SECRET`, `DATABASE_URL` e todas as demais variáveis utilizadas.
+- [x] Cadastro e login.
+- [x] Isolamento de transações e categorias por usuário, inclusive nas relações e mutações.
+- [x] Criar transação.
+- [x] Deletar transação.
+- [x] Editar transação.
+- [x] Listar todas as transações.
+- [x] Criar categoria.
+- [x] Deletar categoria.
+- [x] Editar categoria.
+- [x] Listar todas as categorias.
+- [x] TypeScript, GraphQL, Prisma e SQLite.
+- [x] CORS habilitado.
+- [x] `.env.example` com `JWT_SECRET`, `DATABASE_URL` e todas as demais variáveis utilizadas.
 
 ## Front-end
 
