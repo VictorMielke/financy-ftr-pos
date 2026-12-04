@@ -39,6 +39,18 @@ describe.sequential('API GraphQL com Prisma e SQLite reais', () => {
       expect(result.errors?.[0].extensions.code).toBe('UNAUTHENTICATED');
     }
   });
+  it('exige autenticação em todas as mutações privadas', async () => {
+    const operations = [
+      'mutation{updateProfile(name:"Teste"){id}}',
+      'mutation{createCategory(input:{title:"Teste",icon:"house",color:"blue"}){id}}',
+      'mutation{updateCategory(id:"other",input:{title:"Teste",icon:"house",color:"blue"}){id}}',
+      'mutation{deleteCategory(id:"other")}',
+      'mutation{createTransaction(input:{description:"Teste",amount:100,date:"2026-12-04",type:EXPENSE}){id}}',
+      'mutation{updateTransaction(id:"other",input:{description:"Teste",amount:100,date:"2026-12-04",type:EXPENSE}){id}}',
+      'mutation{deleteTransaction(id:"other")}',
+    ];
+    for (const operation of operations) expect((await graphql(operation)).errors?.[0].extensions.code).toBe('UNAUTHENTICATED');
+  });
   it('cadastra duas contas e guarda somente o hash da senha', async () => {
     const mutation = 'mutation($input:RegisterInput!){register(input:$input){token user{id name email}}}';
     alice = (await graphql(mutation, { input: { name: 'Alice Silva', email: 'ALICE@example.com', password: 'Senha123!' } })).data!.register;

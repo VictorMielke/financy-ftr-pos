@@ -34,37 +34,47 @@ Cada item só será marcado após implementação e validação. Os testes e sua
 
 ## Front-end
 
-- [ ] Cadastro e login.
-- [ ] Mostrar/gerenciar apenas registros do usuário autenticado.
-- [ ] Criar transação.
-- [ ] Deletar transação.
-- [ ] Editar transação.
-- [ ] Listar todas as transações.
-- [ ] Criar categoria.
-- [ ] Deletar categoria.
-- [ ] Editar categoria.
-- [ ] Listar todas as categorias.
-- [ ] React e TypeScript, Vite sem framework e integração GraphQL real.
-- [ ] `.env.example` com `VITE_BACKEND_URL` e todas as demais variáveis utilizadas.
-- [ ] Página `/`: login deslogado e dashboard autenticado.
-- [ ] Seis páginas do Figma: login, cadastro, dashboard, transações, categorias e perfil.
-- [ ] Dois formulários Dialog: transação e categoria, reutilizados para edição.
-- [ ] Layout baseado no Style Guide e nas telas do Figma, com assets locais.
-- [ ] Busca, filtros, paginação, estados de carregamento, vazio e erro.
-- [ ] Navegação responsiva e formulários acessíveis.
+- [x] Cadastro e login.
+- [x] Mostrar/gerenciar apenas registros do usuário autenticado.
+- [x] Criar transação.
+- [x] Deletar transação.
+- [x] Editar transação.
+- [x] Listar todas as transações.
+- [x] Criar categoria.
+- [x] Deletar categoria.
+- [x] Editar categoria.
+- [x] Listar todas as categorias.
+- [x] React e TypeScript, Vite sem framework e integração GraphQL real.
+- [x] `.env.example` com `VITE_BACKEND_URL` e todas as demais variáveis utilizadas.
+- [x] Página `/`: login deslogado e dashboard autenticado.
+- [x] Seis páginas do Figma: login, cadastro, dashboard, transações, categorias e perfil.
+- [x] Dois formulários Dialog: transação e categoria, reutilizados para edição.
+- [x] Layout baseado no Style Guide e nas telas do Figma, com assets locais.
+- [x] Busca, filtros, paginação, estados de carregamento, vazio e erro.
+- [x] Navegação responsiva e formulários acessíveis.
 
 ## Entrega e comprovação
 
-- [ ] Migrações SQLite e execução local documentadas.
-- [ ] Verificação de tipos e build de produção.
-- [ ] Testes da API: autenticação, CRUD, validação, isolamento entre duas contas e persistência.
-- [ ] Testes de navegador dos fluxos principais e comparação visual com o Figma.
-- [ ] Repositório público no GitHub com `backend/` e `frontend/`.
-- [ ] Commits por etapa funcional enviados ao GitHub.
-- [ ] Documentação final e checklist atualizados com evidências reais.
-- [ ] Envio do link na plataforma acadêmica — ação do usuário, sem acesso à plataforma nesta sessão.
+- [x] Migrações SQLite e execução local documentadas.
+- [x] Verificação de tipos e build de produção.
+- [x] Testes da API: autenticação, CRUD, validação, isolamento entre duas contas e persistência.
+- [x] Testes de navegador dos fluxos principais e comparação visual com o Figma.
+- [x] Repositório público no GitHub com `backend/` e `frontend/`.
+- [x] Commits por etapa funcional enviados ao GitHub.
+- [x] Documentação final e checklist atualizados com evidências reais.
+### Ação externa do responsável pela entrega
+
+- [ ] Enviar o link na plataforma acadêmica. Esta sessão não tem acesso à plataforma; o sistema e o repositório estão prontos para envio.
 
 ## Decisões de escopo
 
 A referência tem seis páginas, sem tela de recuperação de senha. O link visual de recuperação será acompanhado de explicação honesta, sem simular envio de e-mail. Upload de avatar é opcional e não faz parte desta entrega.
 A remoção de uma categoria preservará as transações, exibidas como “Sem categoria”.
+
+## Evidências
+
+- `npm run check`: tipos dos dois projetos, 16 testes de API e dois builds aprovados.
+- `npm run test:e2e`: três cenários completos de navegador aprovados; seis páginas, dois diálogos, CRUD, filtros, paginação, isolamento, valores monetários e geometria do Figma.
+- `npm audit`: nenhuma vulnerabilidade conhecida na árvore instalada na data da validação.
+- Capturas reais em `docs/screenshots/`; detalhes em [docs/VALIDACAO.md](docs/VALIDACAO.md).
+- Repositório público: https://github.com/VictorMielke/financy-ftr-pos.
